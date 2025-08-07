@@ -7,7 +7,6 @@ import com.example.PacketUtils.PacketUtilsPlugin
 import com.example.PathingTesting.PathingTesting
 import com.example.PrayerFlicker.EthanPrayerFlickerPlugin
 import com.example.RunEnabler.RunEnabler
-import com.example.UpkeepPlugin.UpkeepPlugin
 import com.example.gauntletFlicker.gauntletFlicker
 import com.example.harpoon2ticker.SwordFish2Tick
 import com.jrplugins.AutoChop.AutoChop
@@ -57,7 +56,6 @@ object PluginTester {
             AutoTrapperPlugin::class.java,
             SpeedDartMakerPlugin::class.java,
             RooftopAgilityPlugin::class.java,
-            UpkeepPlugin::class.java,
             AutoChop::class.java,
             PathingTesting::class.java,
             PiggyUtilsPlugin::class.java,
